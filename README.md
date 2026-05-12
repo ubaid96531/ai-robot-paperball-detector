@@ -2,7 +2,7 @@
 
 An autonomous robot system that detects and tracks paperballs using computer vision and explores its environment using ultrasonic sensors.
 
-**Author: M.Sameer Saadi**
+**Authors: M.Sameer Saadi, Ubaid Ur Rehman**
 
 ## Overview
 
